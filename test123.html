@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Halloween үдэш 2025</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./header.css">
+  <link rel="stylesheet" href="./fix.css">
+  <style>
+    body {
+      overflow-x: hidden;
+    }
+
+    #demo {
+      font-family: 'Creepster', cursive;
+      font-size: 2.5rem;
+      color: #ff0000;
+      text-shadow: 0 0 20px red;
+      animation: pulse 1.2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); text-shadow: 0 0 10px red; }
+      50% { transform: scale(1.1); text-shadow: 0 0 30px darkred; }
+      100% { transform: scale(1); text-shadow: 0 0 10px red; }
+    }
+
+    .expired {
+      font-size: 3rem;
+      color: #ff0000;
+      animation: bloodDrip 3s infinite;
+    }
+
+    @keyframes bloodDrip {
+      0% { text-shadow: 0 0 10px red; transform: translateY(0); }
+      50% { text-shadow: 0 10px 25px crimson; transform: translateY(3px); }
+      100% { text-shadow: 0 0 10px darkred; transform: translateY(0); }
+    }
+
+    .ghost {
+      position: absolute;
+      opacity: 0.6;
+      filter: blur(8px);
+      animation: float 8s ease-in-out infinite;
+    }
+
+    .ghost1 { top: 40%; left: 15%; animation-delay: 0s; }
+    .ghost2 { bottom: 35%; right: 18%; animation-delay: 3s; }
+
+    @keyframes float {
+      0% { transform: translateY(0px) scale(1); opacity: 0.7; }
+      25% { transform: translateY(-30px) scale(1.05); opacity: 1; }
+      50% { transform: translateY(0px) scale(0.95); opacity: 0.8; }
+      75% { transform: translateY(30px) scale(1.1); opacity: 1; }
+      100% { transform: translateY(0px) scale(1); opacity: 0.7; }
+    }
+
+    #soundBtn:hover {
+      box-shadow: 0 0 20px rgba(255, 102, 0, 0.6);
+    }
+    .bat {
+      position: absolute;
+      width: 80px;
+      height: 40px;
+      background-image: url('https://pngimg.com/uploads/bat/bat_PNG37.png');
+      background-size: contain;
+      background-repeat: no-repeat;
+      opacity: 0.9;
+      animation: flyAcross 18s linear infinite;
+    }
+    .bat:nth-child(2) { top: 30%; left: -15%; animation-delay: 6s; }
+    .bat:nth-child(3) { top: 70%; left: -20%; animation-delay: 10s; }
+
+    @keyframes flyAcross {
+      0% { transform: translateX(-150px) rotate(10deg); opacity: 0; }
+      25% { opacity: 1; }
+      50% { transform: translateX(100vw) rotate(-10deg); opacity: 1; }
+      100% { transform: translateX(-150px); opacity: 0; }
+    }
+    .mist {
+      position: repeat;
+      inset: 0;
+      background: url('data:image/jpeg;base64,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') repeat;
+      background-size: cover;
+      mix-blend-mode: lighten;
+      opacity: 0.25;
+      animation: drift 40s linear infinite;
+    }
+    @keyframes drift {
+      from { background-position: 0 0; }
+      to { background-position: 1000px 0; }
+    }
+    .flash {
+      position: fixed;
+      inset: 0;  
+      background: white;
+      opacity: 0;
+      z-index: 50;
+      pointer-events: none;
+      animation: none;
+    }
+    @keyframes flashEffect {
+      0% { opacity: 0; }
+      10% { opacity: 0.9; }
+      20% { opacity: 0; }
+      25% { opacity: 0.7; }
+      40% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .creepy-title {
+      position: relative;
+      color: #ff4500;
+      text-shadow: 0 0 15px red, 0 0 30px darkred;
+    }
+    .creepy-title::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: -8px;
+      width: 6px;
+      height: 12px;
+      background: crimson;
+      border-radius: 50%;
+      animation: drip 2.2s infinite ease-in-out;
+    }
+    @keyframes drip {
+      0% { transform: translateY(0); opacity: 1; }
+      50% { transform: translateY(10px); opacity: 0.8; }
+      100% { transform: translateY(25px); opacity: 0; }
+    }
+  </style>
+</head>
+<body class="bg-black text-gray-100 font-sans">
+<header style="color: rgb(0, 0, 0);" class="py-6 bg-black border-b border-gray-800 flex justify-between items-center px-8">
+    <div class="text-center flex-1">
+      <h1 class="text-4xl font-extrabold text-orange-500 tracking-wider">Halloween үдэш 2025</h1>
+      <p class="text-gray-400 mt-2 text-sm md:text-base">"Сэрэмжтэй бай... аймшгийн үдэш ойртож байна!"</p>
+    </div>
+    <div class="absolute right-6 top-6">
+      <a href="login.html"
+         class="bg-orange-600 hover:bg-orange-700 text-white font-medium px-5 py-2 rounded transition">
+         Нэвтрэх / Бүртгүүлэх
+      </a>
+    </div>
+  </header>
+  <section class="relative h-[80vh] flex flex-col justify-center items-center text-center bg-[url('https://media.istockphoto.com/id/1495983746/video/graveyard-at-midnight-with-full-moon-skeleton-and-witch-4k.jpg?s=640x640&k=20&c=_dVdOBn4LxoB938ZxFqNHTU8FGR14i9_JQTI4lPhz50=')] bg-cover bg-center overflow-hidden">
+    <div class="absolute w-24 h-24 bg-white/60 rounded-full blur-xl ghost ghost1"></div>
+    <div class="absolute w-20 h-20 bg-white/50 rounded-full blur-2xl ghost ghost2"></div>
+    <audio id="ghostSound" loop>
+      <source src="./ghost-whisper-351569 (1).mp3" type="audio/mpeg">
+    </audio>
+    <button id="soundBtn" class="absolute bottom-8 right-8 bg-orange-600 hover:bg-orange-700 text-white font-semibold px-5 py-2 rounded-lg shadow-lg transition z-20">
+      ▶️ Дуу тоглуулах
+    </button>
+    <div class="bg-black/70 p-10 rounded-lg relative z-10">
+      <h2 class="text-5xl font-bold text-orange-400 mb-4 relative">
+        Аймшгийн үдэшлэг
+      </h2>
+      <p class="text-lg text-gray-300 mb-6">10-р сарын 31 | 19:00 | Дунд сургуулийн заал</p>
+      <button id="openModal" class="bg-orange-600 hover:bg-orange-700 text-white px-6 py-2 rounded transition">
+        Бүртгүүлэх
+      </button>
+    </div>
+  </section>
+<section class="py-20 px-6 bg-gray-900 text-center">
+  <h3 class="text-4xl md:text-5xl font-extrabold text-orange-500 mb-8 creepy-title">
+    Таныг юу хүлээж байгаа вэ?
+  </h3>
+  <p class="text-gray-400 max-w-2xl mx-auto mb-12 text-lg">
+    Хэллоуины үдэш хөгжил, айдас, амттанаар дүүрэн мөчүүд таныг хүлээж байна.
+  </p>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+    <div
+      class="p-6 border border-orange-900 bg-gray-800/40 rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-[0_0_25px_rgba(255,120,0,0.6)] hover:border-orange-600 hover:bg-gray-800/70"
+    >
+      <h4 class="text-2xl font-semibold text-orange-400 mb-2">
+        Хувцасны уралдаан
+      </h4>
+      <p class="text-gray-300 mb-5">
+        Хамгийн бүтээлч, аймшгийн дүрийг гаргаж ирээд шагнал ав!
+      </p>
+      <a
+        href="costume.html"
+        class="bg-orange-600 hover:bg-orange-700 text-white px-4 py-2 rounded transition font-medium"
+        >Дэлгэрэнгүй</a
+      >
+    </div>
+    <div
+      class="p-6 border border-orange-900 bg-gray-800/40 rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-[0_0_25px_rgba(255,120,0,0.6)] hover:border-orange-600 hover:bg-gray-800/70"
+    >
+      <h4 class="text-2xl font-semibold text-orange-400 mb-2">Амттаны ширээ</h4>
+      <p class="text-gray-300 mb-5">
+        Хязгааргүй чихэр, амттан, гэнэтийн бэлгүүд таныг хүлээнэ.
+      </p>
+      <a
+        href="candy.html"
+        class="bg-orange-600 hover:bg-orange-700 text-white px-4 py-2 rounded transition font-medium"
+        >Дэлгэрэнгүй</a
+      >
+    </div>
+    <div
+      class="p-6 border border-orange-900 bg-gray-800/40 rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-[0_0_25px_rgba(255,120,0,0.6)] hover:border-orange-600 hover:bg-gray-800/70"
+    >
+      <h4 class="text-2xl font-semibold text-orange-400 mb-2">
+        Нууцлаг хүн чоно, зомби
+      </h4>
+      <p class="text-gray-300 mb-5">
+        Аймшгийн хүн чоно, зомбиноос гарах зориг танд бий юу?
+      </p>
+      <a
+        href="zombie.html"
+        class="bg-orange-600 hover:bg-orange-700 text-white px-4 py-2 rounded transition font-medium"
+        >Дэлгэрэнгүй</a
+      >
+    </div>
+  </div>
+</section>
+
+  <section class="py-16 text-center bg-black border-t border-gray-800">
+    <h3 class="text-3xl font-semibold text-orange-400 mb-4">Halloween хүртэлх хугацаа</h3>
+    <p id="demo" class="font-mono"></p>
+  </section>
+  <div id="myModal" class="fixed inset-0 bg-black/70 hidden z-50 flex justify-center items-center">
+    <div class="bg-gray-900 p-6 rounded-lg w-80 text-center">
+      <h3 class="text-2xl text-orange-400 mb-4">Бүртгүүлэх</h3>
+      <form id="rsvpForm" class="space-y-3">
+        <input type="text" placeholder="Нэр" class="w-full px-3 py-2 bg-gray-800 text-white rounded focus:outline-none" required>
+        <input type="email" placeholder="Имэйл" class="w-full px-3 py-2 bg-gray-800 text-white rounded focus:outline-none">
+        <button type="submit" class="bg-orange-600 hover:bg-orange-700 w-full py-2 rounded transition">Илгээх</button>
+      </form>
+      <p id="successMsg" class="text-green-400 mt-3 hidden">Та бүртгэгдлээ!</p>
+      <button id="closeModal" class="mt-4 text-gray-400 hover:text-orange-400 transition">Хаах</button>
+    </div>
+  </div>
+  <div id="creepy-layer" class="pointer-events-none z-0">
+    <div class="eye" style="top: 25%; left: 35%;"></div>
+    <div class="eye" style="top: 26%; left: 42%;"></div>
+    <div class="bat" style="top: 10%; left: -10%;"></div>
+    <div class="bat"></div>
+    <div class="bat"></div>
+    <div class="mist"></div>
+    <div class="flash" id="flash"></div>
+    <audio id="ghostScream" src="https://pixabay.com/sound-effects/10-ghost-screaming-383166/" preload="auto"></audio>
+  </div>
+  <script>
+    var countDownDate = new Date("Oct 31, 2025 19:30:00").getTime();
+    var x = setInterval(function() {
+      var now = new Date().getTime();
+      var distance = countDownDate - now;
+      var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+      document.getElementById("demo").innerHTML = days + "d " + hours + "h " + minutes + "m " + seconds + "s ";
+      if (distance < 0) {
+        clearInterval(x);
+        var demo = document.getElementById("demo");
+        demo.innerHTML = "💀 EXPIRED 💀";
+        demo.classList.add("expired");
+      }
+    }, 1000);
+    const modal = document.getElementById("myModal");
+    const openBtn = document.getElementById("openModal");
+    const closeBtn = document.getElementById("closeModal");
+    const form = document.getElementById("rsvpForm");
+    const successMsg = document.getElementById("successMsg");
+    openBtn.onclick = () => modal.classList.remove("hidden");
+    closeBtn.onclick = () => modal.classList.add("hidden");
+    form.onsubmit = (e) => {
+      e.preventDefault();
+      successMsg.classList.remove("hidden");
+      setTimeout(() => modal.classList.add("hidden"), 1500);
+    };
+    const ghostSound = document.getElementById("ghostSound");
+    const soundBtn = document.getElementById("soundBtn");
+    let isPlaying = false;
+    ghostSound.volume = 0.3;
+    soundBtn.addEventListener("click", () => {
+      if (!isPlaying) {
+        ghostSound.play();
+        soundBtn.textContent = "⏸ Дуу зогсоох";
+        isPlaying = true;
+      } else {
+        ghostSound.pause();
+        soundBtn.textContent = "▶ Дуу тоглуулах";
+        isPlaying = false;
+      }
+    });
+    document.addEventListener('mousemove', (e) => {
+      document.querySelectorAll('.eye').forEach(eye => {
+        const rect = eye.getBoundingClientRect();
+        const x = e.clientX - (rect.left + rect.width / 2);
+        const y = e.clientY - (rect.top + rect.height / 2);
+        const angle = Math.atan2(y, x);
+        eye.style.transform = `rotate(${angle}rad)`;
+      });
+    });
+    const flash = document.getElementById('flash');
+    function randomFlash() {
+      flash.style.animation = 'flashEffect 0.6s ease';
+      setTimeout(() => { flash.style.animation = 'none'; }, 600);
+    }
+    setInterval(() => {
+      if (Math.random() < 0.3) randomFlash();
+    }, 6000);
+    const ghostScream = document.getElementById('ghostScream');
+    setInterval(() => {
+      if (Math.random() < 0.4) ghostScream.play();
+    }, 10000);
+  </script>
+  <footer class="relative py-8 bg-black border-t border-orange-900 text-center text-gray-400 overflow-hidden">
+  <div class="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1508264165352-258859e62245?auto=format&fit=crop&w=1400&q=80')] bg-cover bg-center"></div>
+  
+  <div class="relative z-10">
+    <p class="text-lg font-medium text-orange-400 drop-shadow-[0_0_10px_#ff4500]">
+  2025 Halloween үдэш | Айдас дүүрэн үдэшлэг 
+    </p>
+    <p class="text-sm text-gray-500 mt-2">
+      © 2025 Nest's Haunted Web Production — All Rights Reserved.
+    </p>
+  </div>
+
+  <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-red-700 via-orange-600 to-red-700 animate-pulse"></div>
+</footer>
+<div id="jumpscare" class="fixed inset-0 bg-black/95 hidden justify-center items-center z-[9999]">
+  <img 
+    src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQAlAMBIgACEQEDEQH/xAAcAAEAAwADAQEAAAAAAAAAAAAABQYHAQIEAwj/xAAyEAABBAIABAQFAwMFAAAAAAABAAIDBAURBhIhMRMiQVEHMmFxgRQjkRVSoRckYoKx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AMNREQEREBERAReqtSkneGtHdTlfhtwaHSN3tBWVzpXKLhhjhvlXWfhpob0b/hBTkVhk4ecxx9lH2cZKz5WkoI5F2exzHacCD9V1QEREBERAREQEREBERAXto1WTOHOSvIxvMdKfxUTQW7HVBO4mpXha0tZ5x66Vop1hIzR6j0URQDfD1obVkx4HI0fRByyo1rdLg0YydkKQDFzyIIS3jmFpLQP4UT/ThzkyMGgrVLGT9lH2o2tB2epQUjPYeCQGSMcrv/VVbdZkI8rj9loGQB67b5QqtfhJdtrBv2IQVxF3maWyOBGjvsuiAiIgIiICIiAiIg+9d7Wb30K9sV8R683Y+yi1y0EkADZ+iC3Y/PQAgyTBmvRysOP4kq7DWzMcPfazhlOxJG6RkLnNb8xHXS+AJadgkH3QbrSy1ecdH9V9pMlWYCefssfwWUsiw2Ivc7fbqpTP5KevE0AEOI9T6oLjf4ppQkt8T89FXb/GsHLyxsMh9xpUOWV8jiXuJJ69SvXjaAttllml8GCJu3yFu/wg99nia1O75GgA7AUdJk55CC46d7hemrQoXZmwVrUjZnHp4jOhUbNGYpXxnu1xCDq97pHczjsldURAREQEREBERAREQFI0pa7MbaB6Wjrw3fT10o5EEhirH6a7Vlje5hDx4hJ6Eb6/4X14jdQdlpn4skwO69ux9dKL2daTZQevDuLMnXI/vAVt43Ef6JnLs9em1AcJ0Tdy0Y7BnVX7i/ASSYcua3Za3YQZQpUZGt/QDjxC5kxfzl4O+YqKcCCRrt3Tqg+8dhzZWSb80Y8ugvlI8ySOee7upXREBERAREQEREBERARFI4XHPyFxjAPJvzFB8IcfanbzRwuI99LpLUsRfPE8fhbdhcJBDVZGWN0B6hfa5gKDoXvexhIGuU9AgwXWu65DTreuiufEVLH03Oc0MDubQb3O/ZV8V5H3IRYa1kR83l7aQTfw5Ablv3GkNcOhK2u/VhnxbvXbeoPtpZdwTbxbs9FXLmEl3kHoT7LcB/T31+TnZ8vyoPztkOFZJbtiSFoETHeYA9fwo+bhexoOgka4a7O7rRsvk8Lj89LTFyPZPn36H22vNJUiuumkxkjXMA2XNO+vsgzCTE3I38roiD/he6lw3ZstBPT3+itLLjo7Iq3I2Mmb1HOO491ZKccBjHhBpB76CDLMphZaLAdF3uddlELWuIKjJIC0gfwsstxeDYkZ7FB8EREBERAREQFbeCZBDISdd/VVMKYx1g1K7JPNrmG9eiDZ6l5jIGlp66Vd4o4hdBGS6TlAHRo9V5cfcdJTDgfTZVHuzuyuRkdJZY2Fj/K2Q9wEFq4JwsfEd2TIXmO5Gu1DH6H3K0WXgShZd54gQOwb00qfwbm6NNscXjxMDW9ddtLT8bxBjJS0tsRFp6/P1QVF/wAJ4I522qdmeG2x/OyVuuh+ylnYfiWOZjGQRvZrT5C7XVXmrlakr2tbMxxPsdqR8eHlJLhr3QY//p1TY+xJNXEs9h/NI5w3r7KcocOVcbRMFeFsTAd6A11VtyWSpwEmSRgAHffZUfO8d4atG9v6uJzu2mlBSOO8bFNO1ui2RgJEze4Vdwecmo2BWyGtHoyQeqcVcUw5Eyfp3Ehx9PZVyW62euIXxHmHyuB9UF9zWUYar3hw1r3WdXX+JIJP7htTeb5ocfG12w5zRv8AhV1ziQAfRB1REQEREBERAU7j2CfFTRjW+U/kqCXvxVnwpmxvPkceqC58C8l+hJTe484209VUM/iZcPkpKkrTodWH+5qneE7DcbxXHEXfs2DoH7laDx7wqMrjRbqM/wB1A3ma5vc/RBisUBlADSOcu1on6K3cM8FvytTE5B+QDa1y26tLHGdPi0Ng/XelB1f6YC2rlq9iCVsjjNYjd5ta7Bp6d1ZKNTKVIMFFi8lXfFPMZ4WyDlMTm9eUkb7/AGQWPhv4b2ZuN8nhLmWvV4KUbZY3wyac9rj5VLcTcCcR4q/i62G4myM9e5MYZHTnmMXTfMfcdFJY/i7LRZy5xBd4esupx0m1rBrua/lewl2x13o7XuzHxCjbPhZ5cHlomST7bz1/m209AO56IIbif4T1qXCtu22/kMhkoW+IC+Q/uH2DVnuQ+HF+jkatKUnxZKzrFhrdHwWj036la5xTx7+uxOUo4HHXX3oYgXmaIxCPf367WZZK/m2SwZXJZ2GKxdpuZyysPy6HTXv17oM5kaGkcp77/HVWbgzh4ZQyW7DSYYjpvpshfHhXhqzn7TYWxFkLTzPlPcj2C1OzSr4LDuhga1oYzXZBmXG8rRZjrM1pvf8ACqy9l+c2bU80jiXF5A+y8aDhERAREQEREBchcIg9Edh8csUzHESRuDmnfsv0rwZehzWCqzAhxfFpwJ9V+Y1fvhzxk/DOFKbrETtmz/IQaDxl8K2ZwOuY0iG16jXRyzK1wHxXirrWx1Z9xnySxk6BX6Q4Zy8GRga9j2lz+ut9VPaDhojY+oQfmnHS8fUKGQrxhzmXj+8HM5nE6109lZYm8c5aHDmaDwTjXNkjJi0dgFvm39CttdVgd80UZ/6hciGNvaNv8IMevcP5a/Ys3b2TuxyXWhs8ddrWNe0DWh0JCi3/AA4/U2GGOvMYWjQdZlLz9dLc/wBLD3ETQfoF1kjjiicQAPwgoeJwdbh+g4Boa49zpZ78Q83HHTnbG/cj9sA32Vr+InE8WLjkBJPsB6rBMlfmyFh8sz3HmOwCeyDyE7XCIgIiICIiAiIgIiIC5aSCCDoj1C4RBd+CePbeBsxNsOdLAH9XE9QF+jeGuKsbnqjJatljnHoRvuV+O17cdlb2Mk8Shakhd/xKD9qgovzNgfjFxDj3Nbdc23GOnUaKszfjq5rAXUi9xHVo6aQbk5waNk6Cz/4icfUMHVfDHMJJ3DQaxZfn/jFk78HhVGGPfUuJ7fhZvevWchO6e5MZZXd3OQenOZm3mbj7FqQnmO2s30ao1EQEREBERAREQEREBERAREQEREBcoiDhERAREQEREBERAREQf//Z"
+    alt="jumpscare" 
+    class="max-w-full max-h-full object-contain animate-pulse brightness-125 contrast-150 transition-transform duration-300 scale-100" />
+</div>
+
+<style>
+@keyframes flicker {
+  from { opacity: 0.8; }
+  to { opacity: 1; }
+}
+.animate-flicker {
+  animation: flicker 0.1s infinite alternate;
+}
+</style>
+
+<script>
+  const scareSound = new Audio("https://cdn.pixabay.com/audio/2022/02/23/audio_aa3c56c8c1.mp3");
+  scareSound.volume = 0.7;
+
+  const loginBtn = document.querySelector('a[href="login.html"]');
+  const jumpscare = document.getElementById("jumpscare");
+  const scareImg = jumpscare.querySelector("img");
+
+  loginBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    jumpscare.classList.remove("hidden");
+    jumpscare.classList.add("flex");
+    scareSound.play();
+    document.body.classList.add("bg-white");
+    scareImg.classList.add("scale-125", "animate-flicker");
+
+    setTimeout(() => {
+      document.body.classList.remove("bg-white");
+      scareImg.classList.remove("scale-125");
+    }, 250);
+    setTimeout(() => {
+      jumpscare.classList.add("hidden");
+      jumpscare.classList.remove("flex");
+      window.location.href = "login.html";
+    }, 2500);
+  });
+</script>
+</body>
+</html>
